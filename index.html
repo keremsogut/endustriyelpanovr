@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Endüstriyel Pano Eğitim Simülasyonu | VR Projesi</title>
+  <meta name="description" content="Unity ile geliştirilen Endüstriyel Pano Eğitim Simülasyonu VR oyunu tanıtım sayfası." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>
+        <span>PanoVR</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#video">Oynanış Videosu</a>
+        <a href="#hakkinda">Proje Hakkında</a>
+        <a href="#ozellikler">Özellikler</a>
+        <a href="#teknoloji">Teknoloji</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="badge">Unity VR • Endüstriyel Eğitim Simülasyonu</div>
+        <h1>Endüstriyel Pano Eğitimini <span class="accent">Sanal Gerçeklik</span> ile Deneyimleyin</h1>
+        <p class="hero-desc">
+          Gerçek ekipmanlara zarar verme veya iş güvenliği riski olmadan, endüstriyel elektrik ve kontrol panolarını
+          birebir sanal ortamda tanıyın, kurulum yapın ve arıza senaryolarını çözün.
+        </p>
+        <div class="hero-actions">
+          <a href="#video" class="btn btn-primary">Tanıtım Videosunu İzle</a>
+          <a href="#hakkinda" class="btn btn-secondary">Projeyi İncele</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Oynanış &amp; Tanıtım Videosu</h2>
+          <p>Simülasyonun VR ortamındaki gerçek zamanlı oynanışını ve eğitim senaryolarını izleyin.</p>
+        </div>
+        <div class="video-wrapper">
+          <div class="video-container">
+            <iframe
+              id="yt-player"
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0"
+              title="Endüstriyel Pano Eğitim Simülasyonu VR Tanıtım Videosu"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <p class="video-note" id="video-note">
+            * Tanıtım videosu eklendiğinde doğrudan bu alanda oynatılacaktır.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="hakkinda" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Proje Hakkında</h2>
+          <p>Neden Endüstriyel Pano VR Simülasyonu?</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Amaç</h3>
+            <p>
+              Elektrik ve otomasyon alanındaki öğrencilerin ve teknisyenlerin, gerçek endüstriyel panolarla
+              karşılaşmadan önce güvenli ve etkileşimli bir ortamda pratik yapmalarını sağlamak.
+            </p>
+          </div>
+          <div class="about-card">
+            <h3>Güvenli Eğitim</h3>
+            <p>
+              Yüksek gerilim, kısa devre veya yanlış bağlantı gibi gerçek hayatta tehlikeli olabilecek durumları
+              sıfır riskle deneyimleme ve öğrenme imkanı sunar.
+            </p>
+          </div>
+          <div class="about-card">
+            <h3>Maliyet Avantajı</h3>
+            <p>
+              Fiziksel pano ve sarf malzeme maliyetlerini ortadan kaldırarak aynı senaryoların sınırsız kez
+              tekrarlanabilmesine olanak tanır.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="ozellikler" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Öne Çıkan Özellikler</h2>
+          <p>Simülasyon içerisinde yer alan temel modüller ve yetenekler</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon">⚡</div>
+            <h3>Gerçekçi Pano Etkileşimi</h3>
+            <p>Şalterler, kontaktörler, sigortalar ve klemenslerle birebir VR el/kontrolcü etkileşimi.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🛠️</div>
+            <h3>Arıza Tespit Senaryoları</h3>
+            <p>Önceden tanımlanmış arıza durumlarını analiz etme ve doğru müdahaleyi gerçekleştirme.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">📋</div>
+            <h3>Adım Adım Rehberlik</h3>
+            <p>Kullanıcıyı yönlendiren görsel ipuçları ve görev tamamlama geri bildirimleri.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🥽</div>
+            <h3>Optimize VR Performansı</h3>
+            <p>Akıcı kare hızı ve ergonomik etkileşim tasarımı ile konforlu VR deneyimi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="teknoloji" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Kullanılan Teknolojiler</h2>
+          <p>Projenin geliştirme altyapısı</p>
+        </div>
+        <div class="tech-pills">
+          <span class="pill">Unity 3D</span>
+          <span class="pill">C#</span>
+          <span class="pill">VR / XR Interaction Toolkit</span>
+          <span class="pill">3D Modelleme</span>
+          <span class="pill">Endüstriyel Otomasyon</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>Endüstriyel Pano Eğitim Simülasyonu VR Projesi</p>
+      <p class="footer-sub">QR kod ile hızlı erişim • Sürekli çevrimiçi tanıtım sayfası</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
