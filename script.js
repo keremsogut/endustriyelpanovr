@@ -1,6 +1,5 @@
-// YouTube video ID'sini buradan kolayca güncelleyebilirsiniz.
-// Örnek: https://www.youtube.com/watch?v=ABC123XYZ -> "ABC123XYZ"
-const YOUTUBE_VIDEO_ID = "";
+// YouTube video ID'si
+const YOUTUBE_VIDEO_ID = "uB6pXvhMxWU";
 
 document.addEventListener("DOMContentLoaded", () => {
   const player = document.getElementById("yt-player");

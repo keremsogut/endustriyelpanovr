@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Endüstriyel Pano Eğitim Simülasyonu | VR Projesi</title>
-  <meta name="description" content="Unity ile geliştirilen Endüstriyel Pano Eğitim Simülasyonu VR oyunu tanıtım sayfası." />
+  <title>Endüstriyel Pano Eğitim Simülasyonu | Mühürleme Devresi VR</title>
+  <meta name="description" content="Unity ile geliştirilen Endüstriyel Pano Mühürleme Devresi VR Eğitim Simülasyonu tanıtım sayfası." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
@@ -20,8 +20,9 @@
       <nav class="nav-links">
         <a href="#video">Oynanış Videosu</a>
         <a href="#hakkinda">Proje Hakkında</a>
-        <a href="#ozellikler">Özellikler</a>
-        <a href="#teknoloji">Teknoloji</a>
+        <a href="#ozellikler">Sistemler</a>
+        <a href="#haptik">Haptik Geri Bildirim</a>
+        <a href="#galeri">Ekran Görüntüleri</a>
       </nav>
     </div>
   </header>
@@ -30,14 +31,14 @@
     <!-- Hero Section -->
     <section class="hero">
       <div class="container hero-inner">
-        <div class="badge">Unity VR • Endüstriyel Eğitim Simülasyonu</div>
-        <h1>Endüstriyel Pano Eğitimini <span class="accent">Sanal Gerçeklik</span> ile Deneyimleyin</h1>
+        <div class="badge">Unity VR • Mühürleme Devresi Eğitimi</div>
+        <h1>Endüstriyel Pano Eğitimini <span class="accent">Sanal Gerçeklik</span> ile Öğrenin</h1>
         <p class="hero-desc">
-          Gerçek ekipmanlara zarar verme veya iş güvenliği riski olmadan, endüstriyel elektrik ve kontrol panolarını
-          birebir sanal ortamda tanıyın, kurulum yapın ve arıza senaryolarını çözün.
+          Endüstriyel pano üzerinde <strong>mühürleme devresinin</strong> nasıl kurulduğunu sıfır iş güvenliği riski
+          ve sıfır ekipman maliyetiyle, adım adım rehberlik ve gerçek zamanlı geri bildirimlerle deneyimleyin.
         </p>
         <div class="hero-actions">
-          <a href="#video" class="btn btn-primary">Tanıtım Videosunu İzle</a>
+          <a href="#video" class="btn btn-primary">Oynanış Videosunu İzle</a>
           <a href="#hakkinda" class="btn btn-secondary">Projeyi İncele</a>
         </div>
       </div>
@@ -48,22 +49,20 @@
       <div class="container">
         <div class="section-header">
           <h2>Oynanış &amp; Tanıtım Videosu</h2>
-          <p>Simülasyonun VR ortamındaki gerçek zamanlı oynanışını ve eğitim senaryolarını izleyin.</p>
+          <p>Simülasyonun VR ortamındaki gerçek zamanlı oynanışını ve mühürleme devresi kurulumunu izleyin.</p>
         </div>
         <div class="video-wrapper">
           <div class="video-container">
             <iframe
               id="yt-player"
-              src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0"
+              src="https://www.youtube.com/embed/uB6pXvhMxWU?rel=0"
               title="Endüstriyel Pano Eğitim Simülasyonu VR Tanıtım Videosu"
               frameborder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowfullscreen
             ></iframe>
           </div>
-          <p class="video-note" id="video-note">
-            * Tanıtım videosu eklendiğinde doğrudan bu alanda oynatılacaktır.
-          </p>
+          <p class="video-note" id="video-note"></p>
         </div>
       </div>
     </section>
@@ -73,28 +72,30 @@
       <div class="container">
         <div class="section-header">
           <h2>Proje Hakkında</h2>
-          <p>Neden Endüstriyel Pano VR Simülasyonu?</p>
+          <p>Mühürleme devresi eğitimini herkes için erişilebilir ve güvenli hale getiriyoruz.</p>
         </div>
         <div class="about-grid">
           <div class="about-card">
-            <h3>Amaç</h3>
+            <h3>Oyunun Amacı</h3>
             <p>
-              Elektrik ve otomasyon alanındaki öğrencilerin ve teknisyenlerin, gerçek endüstriyel panolarla
-              karşılaşmadan önce güvenli ve etkileşimli bir ortamda pratik yapmalarını sağlamak.
+              Endüstriyel pano üzerinde <strong>mühürleme devresinin</strong> nasıl yapıldığını uygulamalı olarak
+              öğretmek. Pano ve devre elemanları hakkında önceden bilgisi olmayan kullanıcılar bile rehberli
+              sistem sayesinde devreyi sıfırdan kurabilir.
             </p>
           </div>
           <div class="about-card">
-            <h3>Güvenli Eğitim</h3>
+            <h3>Güvenli &amp; Hatasız Öğrenme</h3>
             <p>
-              Yüksek gerilim, kısa devre veya yanlış bağlantı gibi gerçek hayatta tehlikeli olabilecek durumları
-              sıfır riskle deneyimleme ve öğrenme imkanı sunar.
+              Yanlış sokete eleman takma veya hatalı klemens kablolaması gibi durumlarda sistem kullanıcıyı anında
+              sesli, görsel ve haptik (titreşim) olarak uyarır; böylece gerçek hayattaki tehlikeler olmadan kalıcı
+              öğrenme sağlanır.
             </p>
           </div>
           <div class="about-card">
-            <h3>Maliyet Avantajı</h3>
+            <h3>Performans Takibi</h3>
             <p>
-              Fiziksel pano ve sarf malzeme maliyetlerini ortadan kaldırarak aynı senaryoların sınırsız kez
-              tekrarlanabilmesine olanak tanır.
+              Pano kapağı açıldığı andan devre tamamlanana kadar geçen süre ve yapılan toplam hata sayısı
+              kaydedilir. "Oyunu Bitir" adımıyla kullanıcı, sonucunu gördüğü değerlendirme sahnesine ışınlanır.
             </p>
           </div>
         </div>
@@ -105,30 +106,113 @@
     <section id="ozellikler" class="section">
       <div class="container">
         <div class="section-header">
-          <h2>Öne Çıkan Özellikler</h2>
-          <p>Simülasyon içerisinde yer alan temel modüller ve yetenekler</p>
+          <h2>Oyun İçi Eğitim Sistemleri</h2>
+          <p>Kullanıcıya sıfırdan rehberlik eden etkileşimli VR modülleri</p>
         </div>
         <div class="features-grid">
           <div class="feature-item">
-            <div class="feature-icon">⚡</div>
-            <h3>Gerçekçi Pano Etkileşimi</h3>
-            <p>Şalterler, kontaktörler, sigortalar ve klemenslerle birebir VR el/kontrolcü etkileşimi.</p>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon">🛠️</div>
-            <h3>Arıza Tespit Senaryoları</h3>
-            <p>Önceden tanımlanmış arıza durumlarını analiz etme ve doğru müdahaleyi gerçekleştirme.</p>
+            <div class="feature-icon">ℹ️</div>
+            <h3>Eleman Bilgilendirme Paneli</h3>
+            <p>
+              Ne işe yaradığını bilmediğiniz bir elemanı (sigorta, kontaktör vb.) bu panele yerleştirdiğinizde,
+              panel ekranında elemanın <strong>ismi ve görevi</strong> anında görüntülenir.
+            </p>
           </div>
           <div class="feature-item">
             <div class="feature-icon">📋</div>
-            <h3>Adım Adım Rehberlik</h3>
-            <p>Kullanıcıyı yönlendiren görsel ipuçları ve görev tamamlama geri bildirimleri.</p>
+            <h3>Görev Takip Panosu</h3>
+            <p>
+              Panonun hemen yanında yer alır. Örneğin <em>"1. Adım: Ortadaki DIN rayının ilk soketine Sigortayı yerleştirin"</em>
+              yönergesiyle ilerler; görev tamamlanınca yazı <strong>yeşile döner, tik işareti çıkar</strong> ve sonraki göreve geçilir.
+            </p>
           </div>
           <div class="feature-item">
-            <div class="feature-icon">🥽</div>
-            <h3>Optimize VR Performansı</h3>
-            <p>Akıcı kare hızı ve ergonomik etkileşim tasarımı ile konforlu VR deneyimi.</p>
+            <div class="feature-icon">🟢</div>
+            <h3>Yeşil Yer Göstergesi</h3>
+            <p>
+              Aktif görevde elemanın pano üzerinde takılması gereken nokta yeşil bir yer göstergesi ile
+              vurgulanır. Doğru hamlede onaylama sesi çalar.
+            </p>
           </div>
+          <div class="feature-item">
+            <div class="feature-icon">⚠️</div>
+            <h3>Akıllı Hata Kontrolü</h3>
+            <p>
+              Yanlış sokete eleman takıldığında <em>"Hata: Elemanı yanlış sokete takıyorsunuz"</em> uyarısı verir.
+              Yanlış klemensler arası kablolamada ise sesli hata uyarısı çalar ve hata sayacı 1 artar.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Haptic Feedback Section -->
+    <section id="haptik" class="section section-alt">
+      <div class="container">
+        <div class="haptic-box">
+          <div class="haptic-badge">VR Etkileşim Teknolojisi</div>
+          <h2>Haptik Geri Bildirim Nedir?</h2>
+          <p>
+            <strong>Haptik geri bildirim (dokunsal geri bildirim)</strong>, sanal gerçeklik kontrolcülerinin
+            titreşim ve dokunsal tepkiler üreterek kullanıcının sanal dünyadaki etkileşimleri fiziksel olarak
+            hissetmesini sağlayan teknolojidir.
+          </p>
+          <p>
+            Simülasyonumuzda kullanıcı yanlış bir sokete eleman yerleştirdiğinde veya hatalı klemensler arasında
+            kablo çekmeye çalıştığında, görsel ve sesli uyarılara ek olarak <strong>VR kontrolcülerine haptik
+            geri bildirim</strong> gönderilir. Bu sayede kullanıcı hatayı anında fiziksel olarak da fark eder
+            ve öğrenme süreci çok daha etkili hale gelir.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots / Gallery Section -->
+    <section id="galeri" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Oyun İçi Ekran Görüntüleri</h2>
+          <p>Simülasyon içerisindeki paneller ve sahnelerden görünümler</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/eleman-paneli.png" alt="Eleman Bilgilendirme Paneli" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="img-placeholder">
+                <span>📸 Eleman Bilgilendirme Paneli</span>
+                <small>images/eleman-paneli.png</small>
+              </div>
+            </div>
+            <figcaption>
+              <strong>Eleman Bilgilendirme Paneli:</strong> Yerleştirilen elemanın adını ve ne işe yaradığını gösterir.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/gorev-panosu.png" alt="Görev Takip Panosu" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="img-placeholder">
+                <span>📸 Görev Takip Panosu</span>
+                <small>images/gorev-panosu.png</small>
+              </div>
+            </div>
+            <figcaption>
+              <strong>Görev Takip Panosu:</strong> Adım adım görevleri, yeşil yer göstergesini ve tamamlanan tikleri sunar.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-img-wrap">
+              <img src="images/sonuc-ekrani.png" alt="Süre ve Hata Sonuç Sahnesi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="img-placeholder">
+                <span>📸 Süre ve Hata Sonuç Ekranı</span>
+                <small>images/sonuc-ekrani.png</small>
+              </div>
+            </div>
+            <figcaption>
+              <strong>Sonuç Sahnesi:</strong> Devrenin tamamlanma süresini ve toplam hata sayısını gösterir.
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -144,8 +228,8 @@
           <span class="pill">Unity 3D</span>
           <span class="pill">C#</span>
           <span class="pill">VR / XR Interaction Toolkit</span>
-          <span class="pill">3D Modelleme</span>
-          <span class="pill">Endüstriyel Otomasyon</span>
+          <span class="pill">Haptik Geri Bildirim</span>
+          <span class="pill">Mühürleme Devresi</span>
         </div>
       </div>
     </section>
