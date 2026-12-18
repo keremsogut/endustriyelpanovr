@@ -457,3 +457,73 @@ body {
     padding: 52px 0;
   }
 }
+
+/* === Karanlık (Siyah + #008000) & Aydınlık (Beyaz + #008000) Tema === */
+html, body {
+  overflow-x: hidden;
+}
+
+:root,
+[data-theme="dark"] {
+  --bg: #050507;
+  --bg-alt: #0b0e0b;
+  --surface: #101410;
+  --card: #101410;
+  --text: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --accent: #008000;
+  --primary: #008000;
+  --border: rgba(0, 128, 0, 0.3);
+}
+
+[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-alt: #f4f8f4;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --text: #09090b;
+  --text-muted: #52525b;
+  --accent: #008000;
+  --primary: #008000;
+  --border: rgba(0, 128, 0, 0.3);
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brand-logo {
+  height: 56px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  /* Beyaz logoyu #008000 (yeşil) yapar */
+  filter: brightness(0) saturate(100%) invert(24%) sepia(98%) saturate(2250%) hue-rotate(103deg) brightness(95%) contrast(106%);
+}
+
+.theme-toggle {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 10px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.btn-primary {
+  background: #008000;
+  color: #ffffff;
+  border-color: #008000;
+}
+
+@media (max-width: 768px) {
+  .brand-logo {
+    height: 42px;
+  }
+}

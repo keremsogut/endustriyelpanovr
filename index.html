@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,7 +16,7 @@
   <header class="navbar">
     <div class="container nav-content">
       <a href="#" class="logo">
-        <img src="KeremSogutLogoBeyaz.png" alt="Kerem Söğüt Logo" style="height: 86px; width: auto; object-fit: contain; display: block;" />
+        <img src="KeremSogutLogoBeyaz.png" alt="Kerem Söğüt Logo" class="brand-logo" />
         <span>PanoVR</span>
       </a>
       <nav class="nav-links">
@@ -26,6 +26,9 @@
         <a href="#haptik">Haptik Geri Bildirim</a>
         <a href="#galeri">Ekran Görüntüleri</a>
       </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Tema değiştir" title="Aydınlık / Karanlık Mod">
+        <span class="theme-icon">☀️</span>
+      </button>
     </div>
   </header>
 
@@ -258,7 +261,15 @@
     <div class="container footer-content">
       <p>Endüstriyel Pano Eğitim Simülasyonu VR Projesi</p>
       <p class="footer-sub">QR kod ile hızlı erişim • Sürekli çevrimiçi tanıtım sayfası • Builded By Kerem Söğüt</p>
-      <p class="footer-sub" style="margin-top: 6px;">İletişim: Kerem Söğüt : <a href="mailto:keremsogut6@gmail.com" style="color: inherit; text-decoration: underline;">keremsogut6@gmail.com</a></p>
+      <div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.12);">
+        <h4 style="margin-bottom: 8px; font-size: 0.95rem; font-weight: 600;">İletişim</h4>
+        <p class="footer-sub" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 18px;">
+          <span>Kerem Söğüt : <a href="mailto:keremsogut6@gmail.com" style="color: inherit; text-decoration: underline;">keremsogut6@gmail.com</a></span>
+          <a href="https://keremsogut.vercel.app" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Web Sayfam</a>
+          <a href="https://github.com/keremsogut" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">GitHub</a>
+          <a href="https://linkedin.com/in/keremsogut" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">LinkedIn</a>
+        </p>
+      </div>
     </div>
   </footer>
 
